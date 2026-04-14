@@ -1,0 +1,15 @@
+h1{
+    color: blue;
+}
+.para{
+    color: brown;
+    background-color: red;
+
+}
+button{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    border-color: chartreuse;
+    border-radius: 1px;
+}
